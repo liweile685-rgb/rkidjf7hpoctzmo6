@@ -147,12 +147,6 @@ input[type=range]{flex:1}
 .wm-bar span{display:inline-block;margin:0 8px}
 body{padding-bottom:46px}
 @media (max-width:640px){.wm-bar{font-size:11px;padding:5px 8px}.wm-bar span{display:block;margin:0}body{padding-bottom:64px}}
-
-/* 试用提示条：黄底黑字，5秒周期闪烁 */
-.trial-banner{background:#ffe600;color:#000;text-align:center;font-weight:700;font-size:14px;padding:7px 12px;line-height:1.55;letter-spacing:.3px;animation:trialFlash 5s infinite}
-.trial-banner .trial-tag{display:inline-block;margin-left:12px;padding:0 8px;border:1px solid #000;border-radius:4px;background:#fff;font-weight:700}
-@keyframes trialFlash{0%,49%{background:#ffe600;color:#000;opacity:1}50%,100%{background:#ffd000;color:#000;opacity:.5}}
-@media (max-width:640px){.trial-banner{font-size:12px;padding:6px 8px}.trial-banner .trial-tag{display:block;margin:4px auto 0;width:fit-content}}
 </style>
 </head>
 <body>
@@ -165,9 +159,7 @@ body{padding-bottom:46px}
     <button id="tab-search" onclick="show('search')">语义检索</button>
     <button id="tab-list" onclick="show('list')">知识点清单</button>
   </div>
-</div>
-<div class="trial-banner"><span>本Demo试用版将在2026年12月29日23:59失效</span><span class="trial-tag">25心理龙兴莹[使用中]</span></div>
-</div>
+</div></div>
 <div class="wrap">
   <!-- 刷题页 -->
   <div class="view on" id="view-quiz">
